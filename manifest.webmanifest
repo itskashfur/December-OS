@@ -1,0 +1,9 @@
+{
+  "name": "December OS \u2014 Personal Discipline System",
+  "short_name": "December OS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "icons": []
+}

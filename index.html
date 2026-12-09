@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d10"><meta name="description" content="Your personal discipline and life tracking system.">
+<title>December OS — Personal Discipline System</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">D</div><div><strong>DECEMBER<span>OS</span></strong><small>PERSONAL COMMAND CENTER</small></div></div>
+  <div class="month-label">YOUR WORKSPACE</div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
+    <button class="nav-item" data-page="daily">◷ <span>Daily routine</span></button>
+    <button class="nav-item" data-page="faith">☾ <span>Prayer & faith</span></button>
+    <button class="nav-item" data-page="fitness">⌁ <span>Fitness</span></button>
+    <button class="nav-item" data-page="nutrition">◉ <span>Nutrition</span></button>
+    <button class="nav-item" data-page="schedule">▤ <span>Schedule</span></button>
+    <button class="nav-item" data-page="learning">⌘ <span>Learning & projects</span></button>
+    <button class="nav-item" data-page="reading">▧ <span>Reading journal</span></button>
+    <button class="nav-item" data-page="screen">◫ <span>Screen time</span></button>
+    <button class="nav-item" data-page="finance">₹ <span>Finance</span></button>
+    <button class="nav-item" data-page="journal">✎ <span>Daily journal</span></button>
+    <button class="nav-item" data-page="analytics">▥ <span>Analytics</span></button>
+    <button class="nav-item" data-page="settings">⚙ <span>Settings & sync</span></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="sync-indicator"><i></i><span id="syncLabel">Saved on this device</span></div><small>DECEMBER CHALLENGE · 2026</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div><div class="eyebrow" id="todayLabel">DECEMBER 2026</div><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><input type="date" id="globalDate" value="2026-12-04"><button class="avatar" title="Settings" data-goto="settings">A</button></div></header>
+<div class="content" id="content"></div>
+<footer>DECEMBER OS <span>·</span> Honest data. Consistent action. Sustainable progress.</footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
